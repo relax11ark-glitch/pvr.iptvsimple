@@ -95,11 +95,11 @@ build_addon(pvr.iptvsimple IPTV DEPLIBS)
 
 include(CTest)
 if(BUILD_TESTING)
-  add_executable(test_epg_genre
-                 tests/TestEpgGenre.cpp
-                 src/iptvsimple/data/EpgGenre.cpp)
-  target_link_libraries(test_epg_genre PRIVATE ${PUGIXML_LIBRARIES})
-  add_test(NAME epg_genre COMMAND test_epg_genre)
+  add_executable(test_settings_migration
+                 tests/TestSettingsMigration.cpp
+                 src/iptvsimple/utilities/SettingsMigration.cpp)
+  target_include_directories(test_settings_migration BEFORE PRIVATE tests/mocks)
+  add_test(NAME settings_migration COMMAND test_settings_migration)
 endif()
 
 include(CPack)
