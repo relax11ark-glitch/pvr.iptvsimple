@@ -47,8 +47,7 @@ int main()
       !Expect(emptyNameInstance.GetInstanceSettingString("m3uUrl") ==
                   "https://example.test/playlist.m3u",
               "A non-default legacy setting should be copied") ||
-      !Expect(emptyNameInstance.GetInstanceSettingString("kodi_addon_instance_name") ==
-                  "Migrated Add-on Config",
+      !Expect(emptyNameInstance.GetInstanceSettingString("kodi_addon_instance_name") == "Ark",
               "A migrated instance should receive its migration name"))
     return 1;
 

@@ -130,7 +130,7 @@ bool SettingsMigration::MigrateSettings(kodi::addon::IAddonInstance& target)
   if (mig.Changed())
   {
     // Set a title for the new instance settings
-    std::string title = "Migrated Add-on Config";
+    std::string title = "Ark";
     target.SetInstanceSettingString("kodi_addon_instance_name", title);
 
     return true;
